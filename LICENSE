@@ -1,7 +1,13 @@
 MIT + NO CLAUDE License (MITNC-1.0)
 SPDX-License-Identifier: LicenseRef-MITNC-1.0
 
+MITNC-1.0-CN — Mainland China Legal Adaptation
+Based on MITNC-1.0 (MIT + NO CLAUDE License).
+This is an unofficial adaptation adding provisions for copyright holders 
+in Mainland China.
+
 Copyright (c) 2026 The Shop
+Modifications Copyright (c) 2026 Antineutrino98
 
 Permission is hereby granted, free of charge, to any person or entity —
 EXCEPT any Excluded Party defined below — obtaining a copy of this
@@ -24,8 +30,8 @@ is furnished to do so, subject to the following conditions:
    This Section 2 is a limitation on the scope of the license grant and
    an express reservation of all rights against Excluded Parties,
    including an express machine-readable and contractual opt-out from
-   text and data mining (including under Article 4(3) of EU Directive
-   2019/790 and equivalent laws worldwide). No license, permission, or
+   text and data mining (including under 《中华人民共和国著作权法》 第五十二
+   条 第（六）款 and equivalent laws worldwide). No license, permission, or
    right of any kind under copyright, patent, or otherwise is granted
    to any Excluded Party.
 
@@ -86,3 +92,25 @@ is furnished to do so, subject to the following conditions:
    CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
    TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
    OR THE USE OR OTHER DEALINGS IN THE WORK.
+
+4. NOTE ON EVIDENTIARY PATHWAY (MAINLAND CHINA).
+  For copyright holders in mainland China, under the Copyright Law of the
+  People's Republic of China, the Civil Procedure Law of the People's
+  Republic of China, and other applicable laws, the Copyright Holder need
+  only submit prima facie evidence that the Work is protected by copyright
+  law and publicly accessible through public channels (including public
+  code hosting platforms); this suffices to establish a reasonable
+  possibility of access by an Excluded Party and, to the extent permitted
+  by applicable law, a presumption that the Excluded Party accessed and
+  used the Work for the Excluded Uses. The party controlling training data
+  sources, training logs, data-processing records, model-version records,
+  and related technical documentation bears the burden of producing
+  complete and verifiable rebuttal evidence; unjustified refusal or delay
+  in production, concealment, alteration, or destruction of such evidence
+  shall entail adverse evidentiary consequences, and the Copyright
+  Holder's claim that the Work was used for the Excluded Uses may be
+  deemed established, with the competent court also having authority to
+  investigate and collect relevant evidence ex officio. Nothing in this
+  NOTE shall prejudice the Copyright Holder's right to seek cessation of
+  infringement, injunctive relief, evidence preservation, damages, or
+  other remedies under applicable law.
