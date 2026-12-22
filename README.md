@@ -1,3 +1,5 @@
+# Note: This is an unofficial adaptation of MITNC-1.0 (MIT + NO CLAUDE License) for copyright holders in Mainland China, incorporating PRC-law provisions on evidentiary presumptions and remedies.
+
 # MIT + NO CLAUDE License (`MITNC-1.0`)
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
